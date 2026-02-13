@@ -1,11 +1,11 @@
 +++
 title= "AI Blogs/Newsletter To Learn About AI Happenings"
-date= 2025-06-18
+date= 2026-02-13
 tags= ["post"]
 draft= false
 +++
 
-![alt](ai-blogs-newsletters-2026-02-12.png)
+![alt](/images/ai-blogs-newsletters-2026-02-12.png)
 
 AI/LLM technology is evolving quickly, in terms of functionality, vocabulary, offerings, and capabilities. To keep up here are a few blogs/newsletter I've found these websites useful to keep up.
 
