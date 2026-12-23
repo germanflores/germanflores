@@ -4,19 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "de8546ad527f6d66",
+        "id": "b6672d3f7f142317",
         "type": "tabs",
         "children": [
           {
-            "id": "8ca6cf653f412e8c",
+            "id": "7aa2ba68f834c49c",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "images/michigan-lake-beach-2026.jpeg"
+                "file": "posts/2026.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-image",
-              "title": "michigan-lake-beach-2026"
+              "icon": "lucide-file",
+              "title": "2026"
             }
           }
         ]
@@ -177,10 +182,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3f27d29583fd5802",
+  "active": "7aa2ba68f834c49c",
   "lastOpenFiles": [
-    "posts/2026.md",
     "posts/ai-blogs-feb-2026.md",
+    "posts/2026.md",
+    "images/michigan-lake-beach-2026.jpeg",
     "posts/Team-Health-Surveys.md",
     "posts/slack.md.md",
     "posts/culture.md.md",
