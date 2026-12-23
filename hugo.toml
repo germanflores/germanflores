@@ -6,7 +6,7 @@ baseURL = "https://germanflores.com"
 title = "Germán Flores"
 author = "Germán Flores"
 copyright = "Germán Flores"
-languageCode = "en-US"
+locale = "en-US"
 
 # Generate a robots.txt for SEO
 enableRobotsTXT = false
