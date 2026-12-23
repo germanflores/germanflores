@@ -12,7 +12,7 @@
 			<copyright>Germán Flores</copyright>
 		
 		
-			<lastBuildDate>Fri, 13 Feb 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -21,6 +21,13 @@
 				<pubDate>Fri, 25 Apr 2025 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/about/</guid>
 				<description>&lt;p&gt;My name is Germán Flores I bring a bias towards action, this manifests itself in my attitude to look for angles instead of angels to solve problems. I have helped technology teams implement effective ways of working using agile principles and frameworks. I&amp;rsquo;m also an observant of team culture and relate to the nuances of &amp;ldquo;Culture Eats Strategy For Breakfast&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;I work at IMG Academy as Sr. Director of Portfolio Management/Project Management Office, you can &lt;a href=&#34;https://www.linkedin.com/in/germanflores&#34;&gt;read about what I bring to the team on linkedin&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>2026</title>
+				<link>http://localhost:1313/posts/2026/12/2026/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/2026/12/2026/</guid>
+				<description>&lt;p&gt;![[michigan-lake-beach-2026.jpeg]]&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AI Blogs/Newsletter To Learn About AI Happenings</title>

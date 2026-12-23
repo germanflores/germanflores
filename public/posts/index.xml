@@ -12,9 +12,16 @@
 			<copyright>Germán Flores</copyright>
 		
 		
-			<lastBuildDate>Fri, 13 Feb 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026</title>
+				<link>http://localhost:1313/posts/2026/12/2026/</link>
+				<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/2026/12/2026/</guid>
+				<description>&lt;p&gt;![[michigan-lake-beach-2026.jpeg]]&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>AI Blogs/Newsletter To Learn About AI Happenings</title>
 				<link>http://localhost:1313/posts/2026/02/ai-blogs-newsletter-to-learn-about-ai-happenings/</link>
